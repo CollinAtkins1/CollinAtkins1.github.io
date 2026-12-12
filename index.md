@@ -64,6 +64,12 @@ After completing my bachelor's degree, I plan to pursue an M.S. in Aerospace Eng
 
 Developed the preliminary stability and control design plan for a VTOL drone concept intended to fly on Titan and sample its hydrocarbon seas. My work includes a qualitative PID–LQR comparison, subsystem input requirements, risk assessment, and a staged verification plan.
 
+### [NACA 2412 Airfoil CFD Analysis](projects/airfoil-cfd.html)
+
+**ANSYS Fluent · Computational Fluid Dynamics · Experimental Validation**
+
+Performed CFD simulations of a NACA 2412 airfoil across ten angles of attack and compared aerodynamic predictions with published wind-tunnel measurements. Conducted a three-mesh refinement study and evaluated two turbulence models, reducing post-stall lift prediction error from 30.25% to 18.75% at 18° using the SST iteration mean.
+
 ### [Aerospace Structures Analysis](projects/structures.html)
 
 **MATLAB · Beam Theory · Experimental Comparison**
