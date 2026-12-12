@@ -1,144 +1,187 @@
 ---
 layout: default
-title: Titan Sea Drone - Stability and Control
+title: Titan Sea Drone (TIDE) - Stability and Control
 ---
-# Titan Sea Drone — Stability and Control
+
+# Titan Sea Drone (TIDE) — Stability and Control
 
 **Senior Design Project · The University of Alabama · August 2026–Present**
 
 **Role:** Stability and Control Lead  
-**Status:** Preliminary design; modeling and verification planning  
-**Planned Analysis Tools:** MATLAB and Simulink
+**Team Size:** 7 Members  
+**Status:** Preliminary Design Review Completed · Development in Progress  
+**Planned Software and Hardware:** MATLAB, Simulink, ArduPilot, Holybro Pixhawk 6C Mini
 
-<p>
-  <a href="/titan-design-plan.pdf" target="_blank" rel="noopener noreferrer">
-    View Stability and Control Design Plan (PDF)
-  </a>
-</p>
-
-<p>
-  <a href="/titan-controller-trade-study.pdf" target="_blank" rel="noopener noreferrer">
-    View Controller Trade Study (PDF)
-  </a>
-</p>
-
-## Project Overview
-
-I am currently serving as the Stability and Control Lead for my senior aerospace engineering design project at The University of Alabama.
-
-For our senior design project, my team is designing a VTOL drone that can fly through Titan's dense atmosphere, land on its hydrocarbon seas, and collect liquid samples for scientific research via a vacuum mechanism.
-
-Our design uses battery-powered flight, with a radioisotope thermoelectric generator (RTG) to slowly recharge the batteries between flights during nighttime. One of our initial design goals is for the drone to be able to travel at least 10 kilometers on a single battery charge before landing on a hydrocarbon sea.
-
-My main responsibility in this project is to focus on the drone's stability and control development. This includes developing an approach to its flight dynamics and control systems to help make sure the vehicle can fly, maneuver, and operate safely throughout the mission.
-
-## My Contributions to Date
-
-As the Stability and Control Lead, I put together a plan for developing our subsystem and worked out what information I would need from the other subsystem leads, such as structures, propulsion, aerodynamics, and electronics, to move forward with our overall design.
-
-My completed work so far includes the following:
-
-- A preliminary qualitative comparison of PID and LQR control.
-- A proposed PID baseline for initial hover-control development.
-- Identification of required model inputs, including mass properties, rotor geometry, thrust characteristics, and actuator response.
-- A preliminary risk assessment and staged verification plan.
-- Fall and spring schedules aligned with the team's design milestones.
-
-My next step is to use the preliminary vehicle specifications from the team to build a hover model in MATLAB and determine how much control authority the drone will have to maintain stable flight.
-
-## Stability and Control Design
-
-I am working on the development of a flight-dynamics model in MATLAB that will allow me to adjust the drone's design parameters as our team continues developing the vehicle. I also plan to use Simulink to develop and test the control system as the team progresses.
-
-The model will incorporate the following flight parameters:
-
-- Vehicle mass and moments of inertia.
-- Center-of-gravity location.
-- Rotor arrangement and spin directions.
-- Rotor thrust and reaction torque characteristics.
-- Motor response and actuator limitations.
-- Atmospheric and operating conditions on Titan.
-
-I plan to start by modeling how the drone behaves while hovering. Afterwards, I will expand the analysis to include forward flight, descent, and landing on Titan's seas.
-
-To do this, I will use rigid-body equations of motion to model the drone's movement. I will also use linearized state-space models to study its stability. I plan to use eigenvalue and controllability analyses to better understand how the drone responds to disturbances and how effectively it can be controlled as well.
-
-## Controller Trade Study — PID vs. LQR
-
-I also conducted a qualitative trade study on two possible control methods: proportional-integral-derivative (PID) control and linear-quadratic regulation (LQR). This was done to better understand their advantages and disadvantages before making a final decision on which approach would work best for our drone.
-
-| Criterion | PID | LQR |
-|---|---|---|
-| Development | Incremental feedback-loop tuning | State-feedback gain design |
-| Coupled Motion | Evaluate interactions between loops | Represent coupling in a state-space model |
-| Motor Limits | Saturation and anti-windup considerations | Check actuator saturation; control-effort penalties do not enforce hard limits |
-
-I proposed starting with PID control for the hover model, primarily because it allows me to adjust and tune the feedback loops one at a time. I plan to keep LQR as an alternative option to explore as the design progresses.
-
-Once both of the control models are developed, I plan to compare them using the results from the following tests: how accurately they follow commands, how quickly they respond, how much they overshoot, and how much control effort they require. I also want to see how well each method performs when the drone's design parameters change.
-
-## Control Authority and Design Considerations
-
-I will also need to consider the drone's mass and weight distribution, how its rotors are arranged, the limits of its motors and other actuators, and the conditions it will experience during the mission when developing the stability and control system.
-
-Key design considerations include the following parameters:
-
-- Control of altitude, roll, pitch, and yaw.
-- Allowable center-of-gravity range.
-- Available thrust and control moments.
-- Rotor and motor saturation limits.
-- Descent-rate and attitude constraints during sea landing.
-- Integration with propulsion, structures, and electronics subsystems.
-
-As the other subsystem leads obtain and provide more information concerning their subsystems, I will use the initial analysis to help me make decisions about the stability and control design and configuration for the drone.
-
-## Risk Management and Verification
-
-I also put together an initial plan to identify any potential risks and check that the control system meets its design requirements. Some of the main concerns I considered were uncertainties in the drone's mass and weight distribution, whether it would have enough control authority to maintain stable flight, the limits of its actuators, and possible challenges when combining the different subsystems.
-
-![Stability and Control Risk Assessment Matrix](/risk-matrix.png)
-
-*Figure 1. Preliminary stability and control risk assessment, including likelihood, impact, and proposed mitigation strategies.*
-
-The planned verification process includes the following listed steps:
-
-1. MATLAB flight-dynamics modeling.
-2. Simulink controller development and simulation.
-3. Motor and rotor characterization.
-4. Sensor calibration and subsystem integration.
-5. Restrained and low-altitude hover testing.
-6. Flight testing of an Earth-based demonstrator.
-
-I plan to maintain separate sets of operating parameters for Earth and Titan. Earth-based testing will help evaluate the control-system implementation; however, it cannot directly validate performance under Titan’s operating conditions.
-
-## Project Timeline and Milestones
-
-I organized the stability and control development schedule around the fall and spring semesters into a pair of Gantt charts, making sure my planned work lines up with the major deadlines and milestones of the team at the same time.
-
-### Fall 2026 — Preliminary Design
-
-I am mainly focused on defining the stability and control requirements, building the initial flight-dynamics models, comparing possible control methods, and putting together a plan to test and verify the system's performance during the fall semester.
-
-![Fall Stability and Control Gantt Chart](/fall-gantt.png)
-
-*Figure 2. Fall 2026 stability and control project timeline and milestones.*
-
-### Spring 2027 — Development and Testing
-
-Later on, I plan to improve the flight-dynamics and control models as our design becomes more developed during the spring semester. I will also work with the other teams to integrate the major subsystems and help carry out ground and flight tests in stages to evaluate the drone's stability and control performance.
-
-![Spring Stability and Control Gantt Chart](/spring-gantt.png)
-
-*Figure 3. Spring 2027 stability and control development and testing schedule.*
-
-## Next Steps
-
-My next step in stability and control development is to develop a hover model that I can update as the team's design becomes more mature and detailed. To do this, I will need information such as the following parameters of the drone: mass, moments of inertia, rotor positions, thrust limits, and motor response. I will then use this model to get an initial idea of how much control authority the drone has during hover.
-
-I plan to test PID and LQR controllers under the same simulated conditions to see how they compare once the model is ready. I will be looking at how accurately each controller follows commands, how quickly the drone settles, how much it overshoots, and how much control effort is needed. I also want to see how changes in the drone's parameters, shifts in its center of gravity, and actuator limits affect its stability and performance.
-
-As the project moves forward, I plan to constantly update this page with the most up-to-date MATLAB and Simulink results, controller response plots, and explanations of the assumptions used in my models. I will also compare the simulations with data from our Earth-based test vehicle as those results become available. This will help show how the design develops and what I've learned throughout the project as it progresses.
+[View Individual Stability and Control Report (PDF)](/TIDE_SC_EOS.pdf)
 
 ---
 
-[← Back to Portfolio](../)
+## Project Overview
+
+TIDE is a four-rotor vertical takeoff and landing (VTOL) drone designed to explore the hydrocarbon seas of Titan, Saturn's largest moon. The vehicle is intended to fly through Titan's atmosphere, land and float on its seas, and collect liquid samples for scientific analysis.
+
+The design uses battery-powered flight and a radioisotope thermoelectric generator (RTG) to recharge the batteries between flights.
+
+Our team is also developing a scaled Earth demonstrator to evaluate the vehicle's flight characteristics, control system, and water takeoff and landing capabilities.
+
+![TIDE Mission Profile](/TIDE_Mission.png)
+
+*Figure 1. Proposed TIDE mission profile, including surface operations, takeoff, forward flight, descent, and landing. Source: Team Preliminary Design Review.*
+
+### Key Mission Requirements
+
+- Travel at least 10 km one way on a single battery charge.
+- Perform vertical takeoffs and landings on Titan's hydrocarbon seas.
+- Remain stable while floating on the surface.
+- Collect and analyze at least one liquid sample and return composition data.
+
+## My Contributions
+
+As the Stability and Control Lead, I am responsible for developing the control system and evaluating the vehicle's stability throughout takeoff, hover, forward flight, descent, and landing.
+
+My contributions during the first semester included:
+
+- Developing the preliminary stability and control subsystem design.
+- Establishing flight dynamics modeling requirements and identifying necessary inputs from other subsystem leads.
+- Conducting a qualitative trade study between PID and LQR control.
+- Calculating preliminary hover thrust requirements for the Earth demonstrator.
+- Developing the proposed closed-loop control architecture.
+- Establishing preliminary verification methods and identifying subsystem risks.
+- Contributing to the team's Mission Concept Review and Preliminary Design Review.
+
+## Preliminary Vehicle Design
+
+Following an evaluation of single-rotor, four-rotor, and eight-rotor configurations, our team selected a quadcopter configuration with twin pontoons for flotation.
+
+The preliminary Earth demonstrator specifications are summarized below.
+
+| Parameter | Preliminary Specification |
+|---|---|
+| Rotor configuration | Quadcopter |
+| Vehicle mass | 2.75 kg |
+| Flotation system | Twin pontoons |
+| Frame materials | Depron XPS and PLA |
+| Flight controller | Holybro Pixhawk 6C Mini |
+| Flight software | ArduPilot Copter |
+| Battery | 6S LiPo |
+| Estimated maximum thrust-to-weight ratio | 3.7:1 |
+| Endurance requirement | 15 minutes |
+
+## Preliminary Hover Analysis
+
+I calculated the thrust required to maintain steady, level hover using the preliminary Earth demonstrator mass and an equal distribution of thrust among the four rotors.
+
+Assuming a symmetric rotor configuration and a centered center of gravity, the total thrust must balance the vehicle's weight.
+
+| Parameter | Calculated Value |
+|---|---:|
+| Vehicle mass | 2.75 kg |
+| Gravitational acceleration | 9.81 m/s² |
+| Total required hover thrust | 26.98 N |
+| Required thrust per rotor | 6.74 N |
+| Estimated percentage of maximum static thrust required | 27% |
+
+The preliminary calculations indicate that the demonstrator should have additional thrust available for maneuvering and responding to disturbances.
+
+Further analysis will determine how shifts in the center of gravity affect individual rotor thrust requirements and the available control authority.
+
+## Controller Selection — PID vs. LQR
+
+I conducted a qualitative trade study comparing proportional-integral-derivative (PID) control and linear-quadratic regulator (LQR) control for attitude and altitude stabilization.
+
+| Criterion | PID | LQR |
+|---|---|---|
+| Development | Individual feedback-loop tuning | State-feedback gain design |
+| Model dependency | Lower initial dependency | Requires an accurate state-space model |
+| Coupled dynamics | Interactions between loops must be evaluated | Coupling represented in the vehicle model |
+| Implementation | Existing ArduPilot functionality | Additional controller development |
+| Actuator limitations | Saturation handling required | Actuator limits must be evaluated |
+
+**PID was selected as the preliminary control approach** because it allows individual feedback loops to be tuned incrementally and is supported by ArduPilot's existing flight control software.
+
+LQR remains an alternative for further evaluation as the vehicle's mass properties and flight dynamics become better defined.
+
+## Control System Architecture
+
+The Earth demonstrator will use a Holybro Pixhawk 6C Mini flight controller running ArduPilot Copter.
+
+The proposed control system uses sensor feedback to estimate the vehicle's attitude and altitude. The controller compares these estimates with commanded values and adjusts the individual motor speeds to correct deviations.
+
+<p align="center">
+  <img src="/TIDE_Control.png" alt="Proposed TIDE closed-loop stability and control architecture" width="420">
+</p>
+
+*Figure 2. Proposed closed-loop stability and control architecture, adapted from the team Preliminary Design Review and presented in my individual end-of-semester report.*
+
+The four rotors will provide control through:
+
+- **Altitude:** Changes in total rotor thrust.
+- **Roll:** Differential thrust across the left and right sides.
+- **Pitch:** Differential thrust between the front and rear rotors.
+- **Yaw:** Changes in the net reaction torque produced by the rotors.
+
+I also investigated ArduPilot's AutoTune functionality as a potential method for refining controller gains once stable hover has been established.
+
+## Modeling and Verification
+
+I plan to develop a parameterized rigid-body flight dynamics model in MATLAB and Simulink. Separate environmental and vehicle parameters will be maintained for the Earth demonstrator and the Titan vehicle.
+
+The planned analysis includes:
+
+- Hover equilibrium and trim calculations.
+- Linearization of the nonlinear equations of motion.
+- State-space modeling and eigenvalue analysis.
+- Controllability analysis.
+- Center-of-gravity limits and control authority.
+- Controller tracking accuracy, overshoot, and settling time.
+- Actuator saturation and disturbance response.
+
+Physical testing will progress through the following stages.
+
+1. Bench testing and sensor calibration.
+2. Restrained testing.
+3. Low-altitude hover testing.
+4. Free-flight testing.
+5. Controlled water takeoffs and landings.
+
+Flight data from the Earth demonstrator will be compared with simulation results to evaluate the accuracy of the model. Titan-specific simulations will account for differences in atmospheric density and gravitational acceleration.
+
+## Project Milestones and Technical Reports
+
+### Mission Concept Review — Fall 2026
+
+Established the initial mission requirements, evaluated potential vehicle configurations, and identified the stability and control subsystem requirements.
+
+[View Team Mission Concept Review (PDF)](/TIDE_MCR.pdf)
+
+### Preliminary Design Review — Fall 2026
+
+Established the preliminary vehicle configuration, evaluated controller alternatives, developed the proposed control architecture, and established preliminary verification methods.
+
+[View Team Preliminary Design Review (PDF)](/TIDE_PDR.pdf)
+
+### Individual End-of-Semester Report — December 2026
+
+Documented my stability and control contributions, including controller selection, preliminary hover calculations, mathematical modeling, control architecture, verification planning, and risk assessment.
+
+[View Individual Stability and Control Report (PDF)](/TIDE_SC_EOS.pdf)
+
+## Next Steps — Spring 2027
+
+My next phase of development will focus on completing the flight dynamics models, evaluating stability and controllability, establishing acceptable center-of-gravity limits, and implementing and tuning the control system.
+
+I will also work with the structures and flotation leads to establish acceptable touchdown attitudes and descent rates for water landings.
+
+Additional results, flight-test data, and controller response plots will be added as development progresses.
+
+## Additional Project Documentation
+
+- [Initial Stability and Control Design Plan](/titan-design-plan.pdf)
+- [Preliminary Controller Trade Study](/titan-controller-trade-study.pdf)
+- [Preliminary Risk Assessment Matrix](/risk-matrix.png)
+- [Fall 2026 Development Schedule](/fall-gantt.png)
+- [Spring 2027 Development Schedule](/spring-gantt.png)
+
+---
+
+[← Back to Portfolio](/)
