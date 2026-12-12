@@ -42,7 +42,7 @@ The structure was required to:
 
 I assisted with researching tensegrity configurations and constructing the physical structure. I also sourced the eye screws and braided nylon paracord used to connect and tension the acrylic members.
 
-During assembly, I helped construct the structure and establish the cord connections necessary to maintain its deployed geometry. I also wrote the abstract for the final technical report.
+During assembly, I helped construct the structure and establish the cord connections necessary to maintain its deployed geometry. I also wrote the abstract, formatted report sections, and made final edits for the final technical report.
 
 ## Structural Design and Fabrication
 
