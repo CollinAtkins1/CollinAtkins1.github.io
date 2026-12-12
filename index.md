@@ -70,6 +70,12 @@ Leading stability and control development for a four-rotor VTOL drone designed t
 
 Performed CFD simulations of a NACA 2412 airfoil across ten angles of attack and compared aerodynamic predictions with published wind-tunnel measurements. Conducted a three-mesh refinement study and evaluated two turbulence models, reducing post-stall lift prediction error from 30.25% to 18.75% at 18° using the SST iteration mean.
 
+### [Collapsible Tensegrity Structure](projects/tensegrity.html)
+
+**Structural Design · Fabrication · Experimental Testing**
+
+Collaborated on the design and fabrication of a six-strut tensegrity structure that collapsed into a 150 × 150 × 150 mm storage volume and supported a 5 lb applied load without structural failure. The team compared experimental deflections with SOLIDWORKS finite element predictions and investigated the effects of cable stiffness and initial tension.
+
 ### [Lightweight Cantilever Beam Design and Testing](projects/beam-design.html)
 
 **Structural Design · Fabrication · Experimental Testing**
