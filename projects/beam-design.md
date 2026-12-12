@@ -25,7 +25,7 @@ Our primary objective was to maximize the beam's load-to-weight ratio while mini
 
 After our initial prototype failed during fabrication, we revised our material selection and manufactured a replacement using poplar wood. Our final beam weighed 81 g, supported the full 5 lb load, and achieved Tier 1 classification.
 
-![Finished poplar cantilever beam](/Beam_Final.png)
+![Finished poplar cantilever beam](/Beam_Final.jpeg)
 
 *Figure 1. Final hollow, tapered poplar beam following experimental load testing.*
 
