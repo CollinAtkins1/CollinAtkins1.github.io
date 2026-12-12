@@ -58,11 +58,11 @@ After completing my bachelor's degree, I plan to pursue an M.S. in Aerospace Eng
 
 ## Engineering Projects
 
-### [Titan Sea Drone — Stability and Control](projects/titan-drone.html)
+### [Titan Sea Drone (TIDE) — Stability and Control](projects/titan-drone.html)
 
 **Senior Design · Stability and Control Lead · In Progress**
 
-Developed the preliminary stability and control design plan for a VTOL drone concept intended to fly on Titan and sample its hydrocarbon seas. My work includes a qualitative PID–LQR comparison, subsystem input requirements, risk assessment, and a staged verification plan.
+Leading stability and control development for a four-rotor VTOL drone designed to explore Titan's hydrocarbon seas. Conducted a PID–LQR controller trade study, developed a proposed closed-loop control architecture, and calculated a preliminary hover thrust requirement of 6.74 N per rotor for the scaled Earth demonstrator. Contributed to the team's Mission Concept Review and Preliminary Design Review.
 
 ### [NACA 2412 Airfoil CFD Analysis](projects/airfoil-cfd.html)
 
