@@ -3,6 +3,37 @@ layout: default
 title: Collin Atkins
 ---
 
+<style>
+.portfolio-headshot {
+  float: right;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 15%;
+  margin: 0 0 15px 25px;
+  border: 2px solid #e1e4e8;
+}
+
+#about-me {
+  clear: both;
+}
+
+@media screen and (max-width: 600px) {
+  .portfolio-headshot {
+    float: none;
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 140px;
+    height: 140px;
+  }
+}
+</style>
+
+<img src="/AIAA_Headshot.jpg"
+     alt="Collin Atkins"
+     class="portfolio-headshot">
+
 # Collin Atkins
 ### Aerospace Engineering Portfolio
 
