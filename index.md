@@ -70,6 +70,12 @@ Developed the preliminary stability and control design plan for a VTOL drone con
 
 Performed CFD simulations of a NACA 2412 airfoil across ten angles of attack and compared aerodynamic predictions with published wind-tunnel measurements. Conducted a three-mesh refinement study and evaluated two turbulence models, reducing post-stall lift prediction error from 30.25% to 18.75% at 18° using the SST iteration mean.
 
+### [Lightweight Cantilever Beam Design and Testing](projects/beam-design.html)
+
+**Structural Design · Fabrication · Experimental Testing**
+
+Collaborated with a four-person team to design, fabricate, and test a lightweight tapered box beam. Following an initial prototype failure, redesigned the beam using poplar wood and reduced its mass by 25.7%. The final 81 g beam supported approximately 28 times its own weight and achieved Tier 1 classification.
+
 ### [Aerospace Structures Analysis](projects/structures.html)
 
 **MATLAB · Beam Theory · Experimental Comparison**
