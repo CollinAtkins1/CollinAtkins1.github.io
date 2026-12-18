@@ -50,13 +50,12 @@ title: Collin Atkins
 
 ## About Me
 
-I am a senior aerospace engineering student at The University of Alabama. I am currently seeking a Summer 2027 engineering internship and plan to pursue my M.S. in Aerospace Engineering and Mechanics beginning in Fall 2027.
+I am a senior aerospace engineering student at The University of Alabama and have been accepted into the Accelerated Master's Program (AMP) to pursue an M.S. in Aerospace Engineering and Mechanics. I am currently seeking a Summer 2027 engineering internship.
 
 I am involved in several student organizations on campus, including the Alabama Rocketry Association (ARA), UA AIAA Student Chapter, Alabama Rock Climbing, and the National Society of Leadership and Success. I am also pursuing an undergraduate research position in the Aerospace Materials and Structures Laboratory (AMSL).
 
-I currently serve as the Stability and Control Lead for my senior design project, TIDE, a drone designed to explore the hydrocarbon seas of Saturn’s moon Titan. Outside of coursework, I designed and built a rocket for National Association of Rocketry (NAR) Level 1 certification and am awaiting my certification flight.
+I currently serve as the Stability and Control Lead for my senior design project, TIDE, a drone designed to explore the hydrocarbon seas of Saturn's moon Titan. Outside of coursework, I designed and built a rocket for National Association of Rocketry (NAR) Level 1 certification and am awaiting my certification flight.
 
-The projects below highlight my experience in computational modeling, aerodynamic analysis, structural design, fabrication, and experimental testing.
 
 ## Engineering Projects
 
